@@ -1,0 +1,7 @@
+allowBuilds:
+  core-js: false
+
+overrides:
+  "@hono/vite-dev-server>@hono/node-server": "^2.1.11"
+  
+verifyDepsBeforeRun: false
